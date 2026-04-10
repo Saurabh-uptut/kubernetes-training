@@ -1,0 +1,226 @@
+{
+  "version": 1,
+  "course": {
+    "title": "Kubernetes Training",
+    "description": "A comprehensive hands-on Kubernetes training covering core concepts, workloads, networking, storage, configuration, and deployment on cloud providers (GKE, EKS, AKS)."
+  },
+  "modules": [
+    {
+      "slug": "getting-started",
+      "title": "Getting Started with Kubernetes",
+      "order": 1,
+      "lessons": [
+        {
+          "slug": "introduction-to-kubernetes",
+          "title": "Introduction to Kubernetes",
+          "order": 1,
+          "contentType": "text",
+          "file": "introduction-to-kubernetes.md"
+        },
+        {
+          "slug": "architecture-of-kubernetes",
+          "title": "Architecture of Kubernetes",
+          "order": 2,
+          "contentType": "text",
+          "file": "architecture-of-kubernetes.md"
+        },
+        {
+          "slug": "kubectl-commands",
+          "title": "Kubectl Commands",
+          "order": 3,
+          "contentType": "text",
+          "file": "kubectl-commands.md"
+        }
+      ]
+    },
+    {
+      "slug": "core-workloads",
+      "title": "Core Kubernetes Workloads",
+      "order": 2,
+      "lessons": [
+        {
+          "slug": "pods",
+          "title": "Pods",
+          "order": 1,
+          "contentType": "text",
+          "file": "pods.md"
+        },
+        {
+          "slug": "replicaset",
+          "title": "ReplicaSet",
+          "order": 2,
+          "contentType": "text",
+          "file": "replicaset.md"
+        },
+        {
+          "slug": "deployments",
+          "title": "Deployments",
+          "order": 3,
+          "contentType": "text",
+          "file": "deployments.md"
+        },
+        {
+          "slug": "rolling-updates",
+          "title": "Rolling Updates",
+          "order": 4,
+          "contentType": "text",
+          "file": "rolling-updates.md"
+        }
+      ]
+    },
+    {
+      "slug": "networking-and-configuration",
+      "title": "Networking & Configuration",
+      "order": 3,
+      "lessons": [
+        {
+          "slug": "namespace",
+          "title": "Namespace",
+          "order": 1,
+          "contentType": "text",
+          "file": "namespace.md"
+        },
+        {
+          "slug": "services-in-kubernetes",
+          "title": "Services in Kubernetes",
+          "order": 2,
+          "contentType": "text",
+          "file": "services-in-kubernetes.md"
+        },
+        {
+          "slug": "ingress-in-kubernetes",
+          "title": "Ingress in Kubernetes",
+          "order": 3,
+          "contentType": "text",
+          "file": "ingress-in-kubernetes.md"
+        },
+        {
+          "slug": "kubeconfig-files",
+          "title": "Organizing Cluster Access Using kubeconfig Files",
+          "order": 4,
+          "contentType": "text",
+          "file": "organizing-cluster-access-using-kubeconfig-files.md"
+        },
+        {
+          "slug": "configmaps",
+          "title": "ConfigMaps",
+          "order": 5,
+          "contentType": "text",
+          "file": "configmaps.md"
+        }
+      ]
+    },
+    {
+      "slug": "storage",
+      "title": "Storage in Kubernetes",
+      "order": 4,
+      "lessons": [
+        {
+          "slug": "volumes-in-kubernetes",
+          "title": "Volumes in Kubernetes",
+          "order": 1,
+          "contentType": "text",
+          "file": "volumes-in-kubernetes.md"
+        },
+        {
+          "slug": "persistent-volumes",
+          "title": "Persistent Volumes",
+          "order": 2,
+          "contentType": "text",
+          "file": "persistent-volumes.md"
+        },
+        {
+          "slug": "pvc-example",
+          "title": "PVC Example",
+          "order": 3,
+          "contentType": "text",
+          "file": "pvc-example.md"
+        }
+      ]
+    },
+    {
+      "slug": "practical-tasks-and-projects",
+      "title": "Practical Tasks & Projects",
+      "order": 5,
+      "lessons": [
+        {
+          "slug": "task-1-deploy-single-app",
+          "title": "TASK 1 - Deploying a Single App on Kubernetes",
+          "order": 1,
+          "contentType": "text",
+          "file": "task-1-deploying-a-single-app-on-kubernetes.md"
+        },
+        {
+          "slug": "task-2-deploy-redis",
+          "title": "TASK 2 - Create Deployment for Redis",
+          "order": 2,
+          "contentType": "text",
+          "file": "task-2-create-deployment-for-redis.md"
+        },
+        {
+          "slug": "task-3-deploy-voting-app",
+          "title": "TASK 3 - Deploy Voting App on Kubernetes",
+          "order": 3,
+          "contentType": "text",
+          "file": "task-3-deploy-voting-app-on-kubernetes.md"
+        },
+        {
+          "slug": "project-3-tier-app",
+          "title": "Project - Deploy a 3-Tier Application on Kubernetes",
+          "order": 4,
+          "contentType": "text",
+          "file": "project-deploy-a-3-tier-application-on-kubernetes.md"
+        }
+      ]
+    },
+    {
+      "slug": "kubernetes-on-cloud",
+      "title": "Kubernetes on Cloud Platforms",
+      "order": 6,
+      "lessons": [
+        {
+          "slug": "gks-overview",
+          "title": "GKS (Google Kubernetes Service) - Overview",
+          "order": 1,
+          "contentType": "text",
+          "file": "gks-google-kubernetes-service-gcp/README.md"
+        },
+        {
+          "slug": "gke-google-kubernetes-kluster",
+          "title": "GKE - Google Kubernetes Kluster",
+          "order": 2,
+          "contentType": "text",
+          "file": "gks-google-kubernetes-service-gcp/gke-google-kubernetes-kluster.md"
+        },
+        {
+          "slug": "gke-file-store-pvc",
+          "title": "File Store PVC on GKE",
+          "order": 3,
+          "contentType": "text",
+          "file": "gks-google-kubernetes-service-gcp/file-store-pvc.md"
+        },
+        {
+          "slug": "gke-solution-3-tier-app",
+          "title": "Solution - 3-Tier Application on GKE",
+          "order": 4,
+          "contentType": "text",
+          "file": "gks-google-kubernetes-service-gcp/solution-3-tier-application-on-gke.md"
+        },
+        {
+          "slug": "eks-elastic-kubernetes-service",
+          "title": "EKS (Elastic Kubernetes Service) - AWS",
+          "order": 5,
+          "contentType": "text",
+          "file": "eks-elastic-kubernetes-service-aws.md"
+        },
+        {
+          "slug": "aks-azure-kubernetes-services",
+          "title": "AKS (Azure Kubernetes Services) - Azure",
+          "order": 6,
+          "contentType": "text",
+          "file": "aks-azure-kubernetes-services-azure.md"
+        }
+      ]
+    }
+  ]
+}
